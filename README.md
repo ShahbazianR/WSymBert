@@ -431,7 +431,7 @@ Email: `leili.mirtaheri@dimes.unical.it`
 
 ## License
 
-No repository-level license file is included in the current snapshot. Add an explicit software/data license before public redistribution so that reuse conditions are unambiguous.
+This repository is licensed under the MIT License - see the LICENSE file for details. The datasets are distributed under the Creative Commons Attribution 4.0 International (CC-BY-4.0) License.
 
 ---
 
